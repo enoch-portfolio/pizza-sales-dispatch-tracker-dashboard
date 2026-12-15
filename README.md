@@ -2,7 +2,7 @@
 
 An interactive dashboard that combines **revenue intelligence** with **live delivery operations**, turning 21,000+ pizza orders into clear, actionable business insights.
 
-[Dashboard Preview<img] width="1442" height="810" alt="PIZZA SALES   DISPATCH TRACKER DASHBOARD" src="https://github.com/user-attachments/assets/97f29830-070c-43ba-a8f7-b1f1ad43f19b" />
+[Dashboard Preview] <img width="1442" height="810" alt="PIZZA SALES   DISPATCH TRACKER DASHBOARD" src="https://github.com/user-attachments/assets/97f29830-070c-43ba-a8f7-b1f1ad43f19b" />
 )
 
 ---
