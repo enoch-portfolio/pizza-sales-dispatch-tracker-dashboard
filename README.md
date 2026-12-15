@@ -2,7 +2,7 @@
 
 An interactive dashboard that combines **revenue intelligence** with **live delivery operations**, turning 21,000+ pizza orders into clear, actionable business insights.
 
-![Dashboard Preview]<img width="1442" height="810" alt="PIZZA SALES   DISPATCH TRACKER DASHBOARD" src="https://github.com/user-attachments/assets/97f29830-070c-43ba-a8f7-b1f1ad43f19b" />
+[Dashboard Preview<img] width="1442" height="810" alt="PIZZA SALES   DISPATCH TRACKER DASHBOARD" src="https://github.com/user-attachments/assets/97f29830-070c-43ba-a8f7-b1f1ad43f19b" />
 )
 
 ---
@@ -93,9 +93,9 @@ Classic (27%), Supreme (25%), Chicken (24%), and Veggie (24%) are nearly even, s
 
 ## 🛠️ Tools & Technologies
 
-- **Dashboard:** Power BI *(update if you used a different tool)*
-- **Data Modeling & Measures:** DAX / Power Query *(update as needed)*
-- **Data Source:** Pizza sales dataset *(add source or link)*
+- **Dashboard:** Power BI 
+- **Data Modeling & Measures:** DAX / Power Query 
+- **Data Source:** Pizza sales dataset
 
 ## 📁 Project Structure
 
@@ -107,9 +107,6 @@ Classic (27%), Supreme (25%), Chicken (24%), and Veggie (24%) are nearly even, s
 ├── dashboard/
 │   └── Pizza_Sales_Dispatch_Tracker.pbix
 └── README.md
-```
-
-*Adjust the folder names to match your repository.*
 
 ## 🚀 How to Use
 
